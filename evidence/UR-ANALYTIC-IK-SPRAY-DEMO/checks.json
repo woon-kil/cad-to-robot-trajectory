@@ -1,0 +1,39 @@
+{
+  "baseline_commit": "fdfa9c9",
+  "restore_sha256": "35f72af9e3b23b9cb2a4e6133eb24623489ed00762f8ccf40000e618a0998943",
+  "urdf_sha256": "a21bf5fb70b3a1745bf2e4816e0f43654539737ba7f2585939ec773d159778d8",
+  "frames": 944,
+  "process_graph_edges": 923,
+  "transition_graph_edges": 20,
+  "process_original_segments": 720,
+  "transition_original_segments": 20,
+  "final_spray_on": false,
+  "inserted_frames_keep_process": true,
+  "tool0_frame0_m": [
+    0.32443339011539574,
+    -0.049862860373622406,
+    0.1595335706377375
+  ],
+  "spray_axis_frame0": [
+    1.7774320622596963e-07,
+    -0.006856974446879043,
+    -0.9999764906743575
+  ],
+  "p022_modified": false,
+  "manifest_modified": false,
+  "coupon_display": "EXISTING_MESH",
+  "mesh_sha256": "ea78058ca33866ef3c69764be48f90da4a6f2491455c9077c514ccecd6acbc16",
+  "mesh_vertices": 413,
+  "mesh_triangles": 564,
+  "robot_display": "STICK_KINEMATICS",
+  "default_view": "CLOSE_TOOL_COUPON",
+  "process_frames": 923,
+  "process_tcp_on_orange_path_max_m": 0.0,
+  "joints_match_restore": true,
+  "spray_hit_process": 899,
+  "spray_hidden_process_miss": 24,
+  "spray_effect_transition": 0,
+  "spray_effect_end": false,
+  "direction_arrow_m": 0.012,
+  "fixed_spray_length_m": null
+}
